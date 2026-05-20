@@ -1,0 +1,3939 @@
+[
+    {
+        "identifier": "18M.1.HL.TZ1.1a",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism",
+            "Market equilibrium"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.1b",
+        "topics": [
+            "Government intervention",
+            "Indirect taxes",
+            "Demand & Supply",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.2a",
+        "topics": [
+            "Market structure",
+            "Profit maximisation"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.2b",
+        "topics": [
+            "Market structure",
+            "Monopoly",
+            "Market power intervention",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.3a",
+        "topics": [
+            "Economic activity",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.3b",
+        "topics": [
+            "Economic activity",
+            "Monetarist AS",
+            "Keynesian AS",
+            "Low unemployment",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.1a",
+        "topics": [
+            "Government intervention",
+            "Subsidies",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.1b",
+        "topics": [
+            "Government intervention",
+            "Indirect taxes",
+            "Market failure",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.2a",
+        "topics": [
+            "Market structure",
+            "Profit maximisation"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.2b",
+        "topics": [
+            "Market structure",
+            "Perfect competition",
+            "Monopoly",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.3b",
+        "topics": [
+            "Government intervention",
+            "Supply-side policies",
+            "Demand-side policies",
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "18M.1.SL.TZ1.2b",
+        "topics": [
+            "Market failure",
+            "Perfect competition",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "18M.1.SL.TZ1.3b",
+        "topics": [
+            "Income inequality",
+            "Government intervention",
+            "Demand-side policies",
+            "Taxation"
+        ]
+    },
+    {
+        "identifier": "18M.1.SL.TZ1.4a",
+        "topics": [
+            "Demand-side policies",
+            "Aggregate demand",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "18M.1.SL.TZ2.1b",
+        "topics": [
+            "Elasticities",
+            "Demand & Supply",
+            "Government intervention",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "18M.1.SL.TZ2.3a",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "18M.1.SL.TZ2.3b",
+        "topics": [
+            "Economic growth",
+            "Low unemployment",
+            "Inflation/Unemp. tradeoff",
+            "Sustainability",
+            "Standard of living"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2a",
+        "topics": [
+            "Low unemployment",
+            "Unemployment"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2b.i",
+        "topics": [
+            "Low unemployment",
+            "Inflation/Unemp. tradeoff"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2b.ii",
+        "topics": [
+            "Demand-side policies",
+            "Inflation/Unemp. tradeoff",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2c",
+        "topics": [
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2d.i",
+        "topics": [
+            "Aggregate supply",
+            "Economic activity",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2d.ii",
+        "topics": [
+            "Aggregate supply",
+            "Economic activity",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2e.i",
+        "topics": [
+            "Economic activity",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2e.iii",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2e.iv",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "Economic activity",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2f",
+        "topics": [
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2g.i",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2g.ii",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.2b",
+        "topics": [
+            "Market structure",
+            "Oligopoly",
+            "Collusion"
+        ]
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.3a",
+        "topics": [
+            "Economic activity",
+            "Aggregate demand"        ]
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.3b",
+        "topics": [
+            "Supply-side policies",
+            "Low unemployment",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.4a",
+        "topics": [
+            "Economic growth",
+            "Supply-side policies",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.4b",
+        "topics": [
+            "Economic growth",
+            "National income statistics",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "18N.1.SL.TZ0.1b",
+        "topics": [
+            "Government intervention",
+            "Merit goods"
+        ]
+    },
+    {
+        "identifier": "18N.1.SL.TZ0.4b",
+        "topics": [
+            "National income statistics",
+            "Measuring development",
+            "Standard of living"
+        ]
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3a.i",
+        "topics": [
+            "Poverty",
+            "Poverty cycles",
+            "Absolute poverty"
+        ]
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3a.ii",
+        "topics": [
+            "Revenue"
+        ]
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3b",
+        "topics": [
+            "Negative cons. externalities",
+            "Positive cons. externalities",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3c",
+        "topics": [
+            "Market structure",
+            "Profit maximisation",
+            "Oligopoly",
+            "Monopolistic comp."
+        ]
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3d",
+        "topics": [
+            "Measuring development",
+            "Economic barriers",
+            "Poverty",
+            "Economic growth",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4a.i",
+        "topics": [
+            "Measuring development",
+            "Poverty",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4a.ii",
+        "topics": [
+            "Monetary policy",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4b",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Aggregate supply",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4c",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "Low inflation",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4d",
+        "topics": [
+            "Poverty",
+            "Economic barriers",
+            "Political & social barriers",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "18N.3.HL.TZ0.3c",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "18N.3.HL.TZ0.3d",
+        "topics": [
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.1b",
+        "topics": [
+            "Market structure",
+            "Monopoly",
+            "Perfect competition",
+            "Market power intervention",
+            "Profit maximisation"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.2a",
+        "topics": [
+            "Elasticities",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.2b",
+        "topics": [
+            "Elasticities",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.3a",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Economic activity",
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.3b",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "Monetarist AS",
+            "Keynesian AS",
+            "Low inflation"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.4a",
+        "topics": [
+            "Government intervention",
+            "Income inequality",
+            "Wealth inequality",
+            "Demand-side policies",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.4b",
+        "topics": [
+            "Government intervention",
+            "Income inequality",
+            "Wealth inequality",
+            "Demand-side policies",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ2.1a",
+        "topics": [
+            "Market failure",
+            "Negative cons. externalities",
+            "Government intervention",
+            "Price floors",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ2.2b",
+        "topics": [
+            "Market structure",
+            "Monopoly",
+            "Perfect competition",
+            "Market power intervention"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ2.3a",
+        "topics": [
+            "Economic activity",
+            "Low unemployment",
+            "Aggregate demand",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.1.HL.TZ2.3b",
+        "topics": [
+            "Low inflation",
+            "Low unemployment",
+            "Inflation/Unemp. tradeoff",
+            "Demand-side policies",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.1b",
+        "topics": [
+            "Market failure",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market power intervention"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.2a",
+        "topics": [
+            "Government intervention",
+            "Price ceilings",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.3a",
+        "topics": [
+            "Aggregate demand",
+            "Floating exchange rates",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.3b",
+        "topics": [
+            "Government intervention",
+            "Low unemployment",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.4a",
+        "topics": [
+            "Economic growth",
+            "Aggregate supply"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.4b",
+        "topics": [
+            "Economic growth",
+            "Low inflation",
+            "Income inequality",
+            "Stable inflation"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.1b",
+        "topics": [
+            "Government intervention",
+            "Subsidies",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.2b",
+        "topics": [
+            "Market failure",
+            "Indirect taxes",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.3a",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.3b",
+        "topics": [
+            "Low inflation",
+            "Supply-side policies",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.4b",
+        "topics": [
+            "Long-run AS",
+            "Aggregate supply",
+            "Economic activity",
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.1a.i",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Trade protection arguments"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.1b",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.1c",
+        "topics": [
+            "Trade protection",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.1d",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Trade protection arguments",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2a.i",
+        "topics": [
+            "Monetary policy"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2a.ii",
+        "topics": [
+            "Fiscal policy",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2b",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Monetary policy"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2c",
+        "topics": [
+            "Balance of payments",
+            "Gov. debt"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2d",
+        "topics": [
+            "Balance of payments",
+            "Gov. debt",
+            "Floating exchange rates",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3a.i",
+        "topics": [
+            "Monetary policy"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3a.ii",
+        "topics": [
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3b",
+        "topics": [
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3c",
+        "topics": [
+            "Market failure",
+            "Negative prod. externalities",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3d",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Measuring development",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4a.i",
+        "topics": [
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4a.ii",
+        "topics": [
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4b",
+        "topics": [
+            "Demand-side policies",
+            "Economic growth",
+            "Economic activity",
+            "Aggregate demand",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4c",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4d",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Sustainability",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1a.i",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1a.ii",
+        "topics": [
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1b",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1c",
+        "topics": [
+            "Trade protection",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1d",
+        "topics": [
+            "Trade protection",
+            "Trade protection arguments",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3a.i",
+        "topics": [
+            "Gov. debt",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3a.ii",
+        "topics": [
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3b",
+        "topics": [
+            "Economic barriers",
+            "Political & social barriers",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3c",
+        "topics": [
+            "Supply-side policies",
+            "Economic growth",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3d",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Supply-side policies",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4a.i",
+        "topics": [
+            "Absolute poverty",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4a.ii",
+        "topics": [
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4b",
+        "topics": [
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4c",
+        "topics": [
+            "Poverty cycles",
+            "Poverty",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4d",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Supply-side policies",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2a",
+        "topics": [
+            "Free trade",
+            "Comparative advantage"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2b",
+        "topics": [
+            "Free trade",
+            "Comparative advantage"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2d",
+        "topics": [
+            "Elasticities",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2e.i",
+        "topics": [
+            "Elasticities",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2e.ii",
+        "topics": [
+            "Elasticities",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2f",
+        "topics": [
+            "Trade protection",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2g",
+        "topics": [
+            "Floating exchange rates",
+            "Balance of payments"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2h",
+        "topics": [
+            "Floating exchange rates"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2i",
+        "topics": [
+            "Floating exchange rates",
+            "Balance of payments"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2j",
+        "topics": [
+            "Floating exchange rates"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3a",
+        "topics": [
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3b",
+        "topics": [
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3c",
+        "topics": [
+            "Price floors",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3d",
+        "topics": [
+            "Price floors",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3e.ii",
+        "topics": [
+            "Price floors",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3f",
+        "topics": [
+            "Demand-side policies",
+            "Low unemployment",
+            "Economic activity",
+            "Aggregate demand",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3g",
+        "topics": [
+            "Supply-side policies",
+            "Demand & Supply",
+            "Government intervention",
+            "Low unemployment",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3h",
+        "topics": [
+            "Supply-side policies",
+            "Demand & Supply",
+            "Government intervention",
+            "Low unemployment",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3i",
+        "topics": [
+            "Aggregate demand",
+            "Government intervention",
+            "Economic activity",
+            "Demand-side policies",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3j",
+        "topics": [
+            "Aggregate demand",
+            "Government intervention",
+            "Economic activity",
+            "Demand-side policies",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.1b",
+        "topics": [
+            "Elasticities",
+            "Government intervention",
+            "Indirect taxes",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.2b",
+        "topics": [
+            "Market structure",
+            "Monopoly",
+            "Profit maximisation",
+            "Market power intervention",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.3a",
+        "topics": [
+            "Aggregate demand",
+            "Government intervention",
+            "Economic activity",
+            "Demand-side policies",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.3b",
+        "topics": [
+            "Measuring development",
+            "Economic growth",
+            "Poverty",
+            "Income inequality",
+            "Wealth inequality"
+        ]
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.4a",
+        "topics": [
+            "Aggregate demand",
+            "Economic activity",
+            "Demand-side policies",
+            "Economic growth",
+            "Keynesian AS"
+        ]
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.4b",
+        "topics": [
+            "Supply-side policies",
+            "Government intervention",
+            "Economic growth",
+            "Economic activity",
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "19N.1.SL.TZ0.2b",
+        "topics": [
+            "Public goods",
+            "Government intervention",
+            "Market failure",
+            "Demand & Supply",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19N.1.SL.TZ0.4a",
+        "topics": [
+            "Economic growth",
+            "Economic activity",
+            "Aggregate supply",
+            "Supply-side policies",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "19N.1.SL.TZ0.4b",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Poverty",
+            "Income inequality",
+            "Wealth inequality"
+        ]
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4a.i",
+        "topics": [
+            "Economic growth",
+            "Economic activity",
+            "Measuring development",
+            "Aggregate supply",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4a.ii",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Trade protection",
+            "Free trade",
+            "Trading blocs"
+        ]
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4b",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism",
+            "Government intervention",
+            "Market structure",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4c",
+        "topics": [
+            "Market failure",
+            "Negative prod. externalities",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4d",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Trading blocs",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1a.i",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Demand & Supply",
+            "Government intervention",
+            "Trading blocs"
+        ]
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1a.ii",
+        "topics": [
+            "Sustainability",
+            "Economic growth",
+            "Measuring development",
+            "Poverty",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1b",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Economic growth",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1c",
+        "topics": [
+            "Free trade",
+            "Trade protection",
+            "Demand & Supply",
+            "Price mechanism",
+            "Trading blocs"
+        ]
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1d",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Trading blocs",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2h.i",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Measuring development",
+            "Aggregate demand",
+            "Aggregate supply"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2h.ii",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Measuring development",
+            "Aggregate demand",
+            "Aggregate supply"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2i",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Measuring development",
+            "Aggregate demand",
+            "Aggregate supply"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2j",
+        "topics": [
+            "Economic activity",
+            "Economic growth",
+            "Measuring development",
+            "Aggregate demand",
+            "Aggregate supply"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2k",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Aggregate supply",
+            "Supply-side policies",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3a.i",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3a.iii",
+        "topics": [
+            "Balance of payments",
+            "Free trade",
+            "Trade protection",
+            "Floating exchange rates",
+            "Fixed exchange rates"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3a.iv",
+        "topics": [
+            "Balance of payments",
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3b",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Supply-side policies",
+            "Low unemployment",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3c",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3d",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3e",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3f.i",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3f.ii",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3g",
+        "topics": [
+            "Economic growth",
+            "Demand-side policies",
+            "Aggregate demand",
+            "Government intervention",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.1a",
+        "topics": [
+            "Elasticities",
+            "Price mechanism",
+            "Profit maximisation",
+            "Demand & Supply",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.1b",
+        "topics": [
+            "Subsidies",
+            "Government intervention",
+            "Demand & Supply",
+            "Market failure",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.2a",
+        "topics": [
+            "Monopoly",
+            "Market structure",
+            "Market power intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.2b",
+        "topics": [
+            "Monopoly",
+            "Market power intervention",
+            "Government intervention",
+            "Market structure",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.3a",
+        "topics": [
+            "Low unemployment",
+            "Low inflation",
+            "Inflation/Unemp. tradeoff",
+            "Aggregate demand",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.3b",
+        "topics": [
+            "Income inequality",
+            "Low inflation",
+            "Stable inflation",
+            "Poverty",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.4a",
+        "topics": [
+            "Low unemployment",
+            "Economic activity",
+            "Poverty measurement",
+            "Demand & Supply",
+            "Economic barriers"
+        ]
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.4b",
+        "topics": [
+            "Low unemployment",
+            "Poverty",
+            "Income inequality",
+            "Economic barriers",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.1.SL.TZ0.1b",
+        "topics": [
+            "Government intervention",
+            "Market failure",
+            "Negative cons. externalities",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "20N.1.SL.TZ0.2a",
+        "topics": [
+            "Price floors",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "20N.1.SL.TZ0.2b",
+        "topics": [
+            "Price ceilings",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1a.i",
+        "topics": [
+            "Monetary union",
+            "Demand-side policies",
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1a.ii",
+        "topics": [
+            "Balance of payments",
+            "Sustainability",
+            "Economic activity",
+            "Trading blocs",
+            "Monetary union"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1b",
+        "topics": [
+            "Floating exchange rates",
+            "Balance of payments",
+            "Economic activity",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1c",
+        "topics": [
+            "Demand-side policies",
+            "Aggregate demand",
+            "AD-AS equilibrium",
+            "Low unemployment",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1d",
+        "topics": [
+            "Balance of payments",
+            "Economic activity",
+            "Sustainability",
+            "Trading blocs",
+            "Monetary union"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2a.i",
+        "topics": [
+            "Trading blocs",
+            "Free trade",
+            "Trade protection",
+            "World Trade Org.",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2a.ii",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2b",
+        "topics": [
+            "Elasticities",
+            "Balance of payments",
+            "Free trade",
+            "Trade protection",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2c",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Demand & Supply",
+            "Price mechanism",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2d",
+        "topics": [
+            "Free trade",
+            "Trade protection",
+            "World Trade Org.",
+            "Trading blocs",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4a.i",
+        "topics": [
+            "Free trade",
+            "Trade protection",
+            "Economic activity",
+            "Trading blocs",
+            "World Trade Org."
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4a.ii",
+        "topics": [
+            "Market failure",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4b",
+        "topics": [
+            "Economic barriers",
+            "Market structure",
+            "Profit maximisation",
+            "Economic activity",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4c",
+        "topics": [
+            "Economic barriers",
+            "Economic activity",
+            "Aggregate supply",
+            "Demand-side policies",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4d",
+        "topics": [
+            "Government intervention",
+            "Measuring development",
+            "Economic barriers",
+            "Political & social barriers",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.1a.i",
+        "topics": [
+            "Gov. debt",
+            "Demand-side policies",
+            "Supply-side policies",
+            "Economic activity",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.1a.ii",
+        "topics": [
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply",
+            "Demand-side policies",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.1b",
+        "topics": [
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Floating exchange rates",
+            "Demand-side policies",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.1c",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Low inflation",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.2a.i",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.2b",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Demand & Supply",
+            "Price mechanism",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.2c",
+        "topics": [
+            "Demand-side policies",
+            "Aggregate demand",
+            "AD-AS equilibrium",
+            "Economic growth",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.2d",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Trade protection arguments",
+            "World Trade Org.",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3a.i",
+        "topics": [
+            "Measuring development",
+            "Poverty",
+            "Economic barriers",
+            "Political & social barriers",
+            "Poverty cycles"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3a.ii",
+        "topics": [
+            "Measuring development",
+            "Poverty",
+            "Economic barriers",
+            "Political & social barriers",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3b",
+        "topics": [
+            "Poverty cycles",
+            "Poverty",
+            "Government intervention",
+            "Economic barriers",
+            "Political & social barriers"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3c",
+        "topics": [
+            "Positive cons. externalities",
+            "Market failure",
+            "Government intervention",
+            "Poverty",
+            "Economic barriers"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3d",
+        "topics": [
+            "Measuring development",
+            "Poverty",
+            "Economic barriers",
+            "Political & social barriers",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4a.i",
+        "topics": [
+            "Free trade",
+            "Trade protection",
+            "World Trade Org.",
+            "Trading blocs",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4a.ii",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4b",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Poverty",
+            "Government intervention",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4c",
+        "topics": [
+            "Aggregate supply",
+            "Long-run AS",
+            "Economic growth",
+            "Supply-side policies",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4d",
+        "topics": [
+            "Trade protection",
+            "Trade protection arguments",
+            "Economic growth",
+            "Measuring development",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.1d",
+        "topics": [
+            "Market structure",
+            "Monopoly",
+            "Market power intervention",
+            "Profit maximisation",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.1e",
+        "topics": [
+            "Monopoly",
+            "Market power intervention",
+            "Market structure",
+            "Profit maximisation",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.1g.ii",
+        "topics": [
+            "Market structure",
+            "Monopolistic comp.",
+            "Profit maximisation",
+            "Demand & Supply",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2a.i",
+        "topics": [
+            "Measuring development",
+            "Low inflation",
+            "Stable inflation",
+            "Economic activity",
+            "Poverty measurement"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2a.ii",
+        "topics": [
+            "Measuring development",
+            "Low inflation",
+            "Stable inflation",
+            "Economic activity",
+            "Poverty measurement"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2a.iii",
+        "topics": [
+            "Measuring development",
+            "Low inflation",
+            "Stable inflation",
+            "Economic activity",
+            "Poverty measurement"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2d.i",
+        "topics": [
+            "Measuring development",
+            "Low inflation",
+            "Stable inflation",
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2d.ii",
+        "topics": [
+            "Measuring development",
+            "Economic growth",
+            "Economic activity",
+            "Poverty measurement",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2d.iii",
+        "topics": [
+            "Measuring development",
+            "Economic growth",
+            "Economic activity",
+            "Aggregate demand",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2e.i",
+        "topics": [
+            "Economic activity",
+            "Aggregate demand",
+            "Demand-side policies",
+            "Aggregate supply",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2f.i",
+        "topics": [
+            "Demand & Supply",
+            "Economic growth",
+            "Economic activity",
+            "Trade protection",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.3a.i",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.3a.ii",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Trade protection"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.1a",
+        "topics": [
+            "Government intervention",
+            "Price floors",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.2a",
+        "topics": [
+            "Market structure",
+            "Monopolistic comp.",
+            "Profit maximisation",
+            "Demand & Supply",
+            "Perfect competition"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.2b",
+        "topics": [
+            "Market structure",
+            "Monopoly",
+            "Perfect competition",
+            "Profit maximisation",
+            "Market power intervention"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.3a",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Aggregate demand",
+            "Economic activity",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.3b",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Aggregate demand",
+            "Supply-side policies",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.4a",
+        "topics": [
+            "Low unemployment",
+            "Economic activity",
+            "Supply-side policies",
+            "Demand-side policies",
+            "Economic barriers"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.4b",
+        "topics": [
+            "Low unemployment",
+            "Economic activity",
+            "Supply-side policies",
+            "Demand-side policies",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.1a",
+        "topics": [
+            "Government intervention",
+            "Subsidies",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.2b",
+        "topics": [
+            "Government intervention",
+            "Market structure",
+            "Market power intervention",
+            "Monopoly",
+            "Perfect competition"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.3a",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Aggregate supply",
+            "Supply-side policies",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.3b",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Aggregate demand",
+            "Economic activity",
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.4a",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Poverty measurement",
+            "Poverty",
+            "Relative poverty"
+        ]
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.4b",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Government intervention",
+            "Taxation",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.1b",
+        "topics": [
+            "Sustainability",
+            "Government intervention",
+            "Market failure",
+            "Negative prod. externalities",
+            "Indirect taxes"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.2a",
+        "topics": [
+            "Government intervention",
+            "Indirect taxes",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.3a",
+        "topics": [
+            "Economic activity",
+            "Aggregate demand",
+            "Demand-side policies",
+            "Monetary policy",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.3b",
+        "topics": [
+            "Economic growth",
+            "Aggregate supply",
+            "Supply-side policies",
+            "Demand-side policies",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.4a",
+        "topics": [
+            "Aggregate demand",
+            "Demand-side policies",
+            "Economic activity",
+            "Aggregate supply",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.4b",
+        "topics": [
+            "Low unemployment",
+            "Economic activity",
+            "Monetary policy",
+            "Demand-side policies",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.1a",
+        "topics": [
+            "Elasticities",
+            "Demand & Supply",
+            "Price mechanism",
+            "Trade protection",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.2b",
+        "topics": [
+            "Sustainability",
+            "Government intervention",
+            "Market failure",
+            "Negative prod. externalities",
+            "Common pool resources"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.3a",
+        "topics": [
+            "Low unemployment",
+            "Economic activity",
+            "Aggregate demand",
+            "Demand-side policies",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.3b",
+        "topics": [
+            "Low unemployment",
+            "Economic activity",
+            "Supply-side policies",
+            "Demand-side policies",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.4a",
+        "topics": [
+            "Aggregate demand",
+            "Demand-side policies",
+            "Monetary policy",
+            "Low inflation",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.4b",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Monetary policy",
+            "Demand-side policies",
+            "AD-AS equilibrium"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.1a.ii",
+        "topics": [
+            "Free trade",
+            "Trade protection"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.1b",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Low inflation"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.1c",
+        "topics": [
+            "Perfect competition",
+            "Profit maximisation"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.1d",
+        "topics": [
+            "Free trade",
+            "Trade protection",
+            "Economic growth",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2a.i",
+        "topics": [
+            "Fixed exchange rates",
+            "Floating exchange rates",
+            "Managed exchange rates"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2a.ii",
+        "topics": [
+            "Monetary policy",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2b",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2c",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2d",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3a.i",
+        "topics": [
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3a.ii",
+        "topics": [
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3b",
+        "topics": [
+            "Positive cons. externalities",
+            "Market failure",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3c",
+        "topics": [
+            "Economic growth",
+            "Production possibilities curve (PPC)"
+        ]
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3d",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Government intervention",
+            "Economic barriers",
+            "Political & social barriers"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1a.i",
+        "topics": [
+            "Trade protection",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1a.ii",
+        "topics": [
+            "Aggregate demand",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1b",
+        "topics": [
+            "Trade protection",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1c",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1d",
+        "topics": [
+            "Free trade",
+            "Trade protection",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2a.i",
+        "topics": [
+            "Balance of payments"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2a.ii",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2b",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Low inflation",
+            "Stable inflation"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2c",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2d",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3a.i",
+        "topics": [
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3a.ii",
+        "topics": [
+            "Government intervention",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3b",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism",
+            "Subsidies"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3c",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3d",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Government intervention",
+            "Poverty",
+            "Poverty cycles"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4a.i",
+        "topics": [
+            "Economic growth",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4a.ii",
+        "topics": [
+            "Poverty",
+            "Poverty cycles"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4b",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4c",
+        "topics": [
+            "Negative prod. externalities",
+            "Market failure",
+            "Common pool resources"
+        ]
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4d",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Economic barriers",
+            "Political & social barriers"
+        ]
+    },
+    {
+        "identifier": "21M.3.HL.TZ0.1e",
+        "topics": [
+            "Poverty cycles",
+            "Economic barriers",
+            "Poverty",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "21M.3.HL.TZ0.2c",
+        "topics": [
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "21M.3.HL.TZ0.2e",
+        "topics": [
+            "Low inflation",
+            "Stable inflation"
+        ]
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.1a",
+        "topics": [
+            "Market failure",
+            "Positive cons. externalities",
+            "Public goods",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.1b",
+        "topics": [
+            "Negative prod. externalities",
+            "Government intervention",
+            "Indirect taxes",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.2a",
+        "topics": [
+            "Oligopoly",
+            "Market structure",
+            "Profit maximisation"
+        ]
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.2b",
+        "topics": [
+            "Market power intervention",
+            "Monopoly",
+            "Government intervention",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.3a",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Aggregate supply",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.3b",
+        "topics": [
+            "Low inflation",
+            "Aggregate demand",
+            "Aggregate supply",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.4a",
+        "topics": [
+            "Economic growth",
+            "Supply-side policies",
+            "Economic activity",
+            "Long-run AS"
+        ]
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.4b",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Sustainability",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.1a",
+        "topics": [
+            "Demand & Supply",
+            "Elasticities",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.1b",
+        "topics": [
+            "Elasticities",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.2a",
+        "topics": [
+            "Government intervention",
+            "Price floors",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.3b",
+        "topics": [
+            "Demand-side policies",
+            "Low unemployment",
+            "Government intervention",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.4b",
+        "topics": [
+            "Government intervention",
+            "Income inequality",
+            "Wealth inequality",
+            "Relative poverty"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1a.i",
+        "topics": [
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1a.ii",
+        "topics": [
+            "Balance of payments"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1b",
+        "topics": [
+            "Floating exchange rates",
+            "Balance of payments",
+            "Managed exchange rates"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1c",
+        "topics": [
+            "Economic growth",
+            "Long-run AS",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1d",
+        "topics": [
+            "Floating exchange rates",
+            "Balance of payments",
+            "Managed exchange rates",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2a.i",
+        "topics": [
+            "Trade protection",
+            "Trade protection arguments"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2a.ii",
+        "topics": [
+            "World Trade Org.",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2b",
+        "topics": [
+            "Trade protection",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2c",
+        "topics": [
+            "Free trade",
+            "Trade protection arguments",
+            "Trade protection"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2d",
+        "topics": [
+            "Free trade",
+            "Trade protection arguments",
+            "Trading blocs",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3a.i",
+        "topics": [
+            "Economic activity",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3a.ii",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3b",
+        "topics": [
+            "Subsidies",
+            "Demand & Supply",
+            "Government intervention",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3c",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3d",
+        "topics": [
+            "Poverty",
+            "Measuring development",
+            "Economic barriers",
+            "Political & social barriers"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4a.i",
+        "topics": [
+            "Economic activity",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4a.ii",
+        "topics": [
+            "Sustainability",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4b",
+        "topics": [
+            "Economic activity",
+            "Low unemployment",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4c",
+        "topics": [
+            "Market failure",
+            "Negative prod. externalities",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4d",
+        "topics": [
+            "Economic growth",
+            "Supply-side policies",
+            "Economic activity",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1a.i",
+        "topics": [
+            "Trade protection",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1a.ii",
+        "topics": [
+            "World Trade Org.",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1b",
+        "topics": [
+            "Trade protection",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1c",
+        "topics": [
+            "Floating exchange rates",
+            "Balance of payments",
+            "Managed exchange rates"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1d",
+        "topics": [
+            "Trade protection",
+            "Trade protection arguments",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.4a.ii",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.4b",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Aggregate supply",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.4c",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.4d",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Economic activity",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2a",
+        "topics": [
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2b",
+        "topics": [
+            "Economic growth",
+            "Aggregate demand",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2c",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2d",
+        "topics": [
+            "Balance of payments",
+            "Economic activity",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2g",
+        "topics": [
+            "Low inflation",
+            "Stable inflation",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2h",
+        "topics": [
+            "Monetary union",
+            "Low inflation",
+            "Stable inflation",
+            "Demand-side policies",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2i",
+        "topics": [
+            "Government intervention",
+            "Income inequality"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2j",
+        "topics": [
+            "Government intervention",
+            "Income inequality"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.3b",
+        "topics": [
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.3c",
+        "topics": [
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.3d",
+        "topics": [
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.3l",
+        "topics": [
+            "Balance of payments",
+            "Free trade",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "22M.1.HL.TZ0.1a",
+        "topics": [
+            "Market structure",
+            "Perfect competition",
+            "Monopolistic comp."
+        ]
+    },
+    {
+        "identifier": "22M.1.HL.TZ0.1b",
+        "topics": [
+            "Market power intervention",
+            "Monopoly",
+            "Oligopoly",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "22M.1.HL.TZ0.3a",
+        "topics": [
+            "Free trade",
+            "Trade protection",
+            "Trading blocs",
+            "World Trade Org."
+        ]
+    },
+    {
+        "identifier": "22M.1.HL.TZ0.3b",
+        "topics": [
+            "Trading blocs",
+            "Free trade",
+            "Trade protection",
+            "World Trade Org."
+        ]
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.1a",
+        "topics": [
+            "Government intervention",
+            "Subsidies",
+            "Indirect taxes",
+            "Income inequality"
+        ]
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.1b",
+        "topics": [
+            "Indirect taxes",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.2a",
+        "topics": [
+            "Supply-side policies",
+            "Economic growth",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.2b",
+        "topics": [
+            "Supply-side policies",
+            "Low unemployment",
+            "Government intervention",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.3a",
+        "topics": [
+            "Economic barriers",
+            "Political & social barriers",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.3b",
+        "topics": [
+            "Economic barriers",
+            "Political & social barriers",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2a.i",
+        "topics": [
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2a.ii",
+        "topics": [
+            "Measuring development",
+            "Poverty",
+            "Income inequality"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2b.i",
+        "topics": [
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2b.ii",
+        "topics": [
+            "Economic growth",
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2c",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Economic activity",
+            "Balance of payments"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2d",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Low inflation",
+            "Stable inflation"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2e",
+        "topics": [
+            "Poverty cycles",
+            "Poverty",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2f",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism",
+            "Government intervention",
+            "Subsidies"
+        ]
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2g",
+        "topics": [
+            "Government intervention",
+            "Economic growth",
+            "Measuring development",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.i",
+        "topics": [
+            "Low unemployment",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.ii",
+        "topics": [
+            "Economic growth",
+            "Measuring development",
+            "Economic barriers"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.iii",
+        "topics": [
+            "Elasticities",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.iv",
+        "topics": [
+            "Elasticities",
+            "Price mechanism",
+            "Balance of payments"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.vi",
+        "topics": [
+            "Indirect taxes",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.vii",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Long-run AS",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1b",
+        "topics": [
+            "Income inequality",
+            "Government intervention",
+            "Indirect taxes",
+            "Subsidies"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.2a.i",
+        "topics": [
+            "Market failure",
+            "Negative prod. externalities",
+            "Common pool resources"
+        ]
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.2b",
+        "topics": [
+            "Market failure",
+            "Government intervention",
+            "Negative prod. externalities",
+            "Common pool resources"
+        ]
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.1a",
+        "topics": [
+            "Positive cons. externalities",
+            "Market failure",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.1b",
+        "topics": [
+            "Government intervention",
+            "Market failure",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market power intervention"
+        ]
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.2a",
+        "topics": [
+            "Gov. debt",
+            "Economic activity",
+            "Sustainability",
+            "Economic growth",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.2b",
+        "topics": [
+            "Low inflation",
+            "Low unemployment",
+            "Inflation/Unemp. tradeoff",
+            "Aggregate demand",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.3b",
+        "topics": [
+            "Trading blocs",
+            "Free trade",
+            "Trade protection",
+            "World Trade Org.",
+            "Trade protection arguments"
+        ]
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.1a",
+        "topics": [
+            "Government intervention",
+            "Price ceilings",
+            "Price floors",
+            "Indirect taxes",
+            "Subsidies"
+        ]
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.1b",
+        "topics": [
+            "Public goods",
+            "Market failure",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.2a",
+        "topics": [
+            "Demand-side policies",
+            "Economic activity",
+            "Aggregate demand",
+            "Economic growth",
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.2b",
+        "topics": [
+            "Demand-side policies",
+            "Economic activity",
+            "Aggregate demand",
+            "AD-AS equilibrium",
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.3a",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.3b",
+        "topics": [
+            "Floating exchange rates",
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Balance of payments",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.i",
+        "topics": [
+            "Price mechanism",
+            "Demand & Supply",
+            "Profit maximisation",
+            "Elasticities",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.ii",
+        "topics": [
+            "Market structure",
+            "Profit maximisation",
+            "Perfect competition",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.iii",
+        "topics": [
+            "Price floors",
+            "Price mechanism",
+            "Demand & Supply",
+            "Government intervention",
+            "Elasticities"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.iv",
+        "topics": [
+            "Price floors",
+            "Market failure",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.v",
+        "topics": [
+            "Indirect taxes",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism",
+            "Elasticities"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.vi",
+        "topics": [
+            "Elasticities",
+            "Price mechanism",
+            "Demand & Supply",
+            "Market structure",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.vii",
+        "topics": [
+            "Elasticities",
+            "Price mechanism",
+            "Demand & Supply",
+            "Economic activity",
+            "Trade protection arguments"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1b",
+        "topics": [
+            "Government intervention",
+            "Market failure",
+            "Negative prod. externalities",
+            "Demand & Supply",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.2a.v",
+        "topics": [
+            "Government intervention",
+            "Income inequality",
+            "Demand-side policies",
+            "Wealth inequality",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.2a.vi",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Poverty",
+            "Poverty measurement",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.1a",
+        "topics": [
+            "Monopolistic comp.",
+            "Market structure",
+            "Profit maximisation",
+            "Perfect competition",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.1b",
+        "topics": [
+            "Monopolistic comp.",
+            "Oligopoly",
+            "Market structure",
+            "Profit maximisation",
+            "Market power intervention"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.2a",
+        "topics": [
+            "Low unemployment",
+            "Economic activity",
+            "Aggregate supply",
+            "Monetarist AS",
+            "Keynesian AS"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.2b",
+        "topics": [
+            "Monetary policy",
+            "Demand-side policies",
+            "Economic activity",
+            "Aggregate demand",
+            "Low unemployment"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.3a",
+        "topics": [
+            "Measuring development",
+            "Economic barriers",
+            "Political & social barriers",
+            "Economic growth",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.3b",
+        "topics": [
+            "Economic barriers",
+            "Political & social barriers",
+            "Measuring development",
+            "Economic growth",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.1a",
+        "topics": [
+            "Elasticities",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market failure",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.1b",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism",
+            "Market failure",
+            "Market structure",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.2a",
+        "topics": [
+            "Low unemployment",
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.2b",
+        "topics": [
+            "Low inflation",
+            "Low unemployment",
+            "Inflation/Unemp. tradeoff",
+            "Economic activity",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.3a",
+        "topics": [
+            "Poverty cycles",
+            "Economic barriers",
+            "Measuring development",
+            "Economic growth",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.3b",
+        "topics": [
+            "Supply-side policies",
+            "Market failure",
+            "Government intervention",
+            "Poverty",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.1a",
+        "topics": [
+            "Positive cons. externalities",
+            "Market failure",
+            "Government intervention",
+            "Public goods",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.1b",
+        "topics": [
+            "Subsidies",
+            "Positive cons. externalities",
+            "Market failure",
+            "Government intervention",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.2a",
+        "topics": [
+            "Low inflation",
+            "Aggregate demand",
+            "Aggregate supply",
+            "Economic activity",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.2b",
+        "topics": [
+            "Low inflation",
+            "Low unemployment",
+            "Inflation/Unemp. tradeoff",
+            "Economic activity",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.3a",
+        "topics": [
+            "Poverty cycles",
+            "Economic barriers",
+            "Poverty",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.3b",
+        "topics": [
+            "Measuring development",
+            "Economic growth",
+            "Poverty",
+            "Sustainability",
+            "Economic barriers"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.1a",
+        "topics": [
+            "Government intervention",
+            "Indirect taxes",
+            "Market failure",
+            "Demand & Supply",
+            "Negative prod. externalities"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.1b",
+        "topics": [
+            "Public goods",
+            "Market failure",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.2a",
+        "topics": [
+            "Poverty measurement",
+            "Poverty",
+            "Relative poverty",
+            "Absolute poverty",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.2b",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Government intervention",
+            "Demand-side policies",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.3a",
+        "topics": [
+            "Gov. debt",
+            "Economic barriers",
+            "Economic growth",
+            "Economic activity",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.3b",
+        "topics": [
+            "Poverty",
+            "Economic growth",
+            "Measuring development",
+            "Government intervention",
+            "Economic barriers"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1ai",
+        "topics": [
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply",
+            "Economic growth",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1aii",
+        "topics": [
+            "Sustainability",
+            "Measuring development",
+            "Economic growth",
+            "Economic activity",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1bi",
+        "topics": [
+            "Balance of payments",
+            "Economic activity",
+            "Economic growth",
+            "Trade protection",
+            "Free trade"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1biii",
+        "topics": [
+            "Income inequality",
+            "Wealth inequality",
+            "Poverty",
+            "Measuring development",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1c",
+        "topics": [
+            "Demand & Supply",
+            "Price mechanism",
+            "Elasticities",
+            "Free trade",
+            "Trade protection"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1d",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Fixed exchange rates",
+            "Balance of payments",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1e",
+        "topics": [
+            "Trading blocs",
+            "Free trade",
+            "Low unemployment",
+            "Trade protection",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1f",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Long-run AS",
+            "Supply-side policies"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1g",
+        "topics": [
+            "Trading blocs",
+            "Free trade",
+            "Trade protection",
+            "Economic growth",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2ai",
+        "topics": [
+            "Relative poverty",
+            "Poverty",
+            "Measuring development",
+            "Income inequality",
+            "Wealth inequality"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2aii",
+        "topics": [
+            "Measuring development",
+            "Economic barriers",
+            "Economic growth",
+            "Supply-side policies",
+            "Poverty"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2bi",
+        "topics": [
+            "Low inflation",
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2c",
+        "topics": [
+            "Demand-side policies",
+            "Economic activity",
+            "Aggregate demand",
+            "AD-AS equilibrium",
+            "Economic growth"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2d",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Fixed exchange rates",
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2e",
+        "topics": [
+            "Subsidies",
+            "Government intervention",
+            "Price mechanism",
+            "Demand & Supply",
+            "Price ceilings"
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2f",
+        "topics": [
+            "Trade protection",
+            "Free trade",
+            "Demand & Supply",
+            "Economic growth",
+            "World Trade Org."
+        ]
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2g",
+        "topics": [
+            "Government intervention",
+            "Supply-side policies",
+            "Market failure",
+            "Economic growth",
+            "Measuring development"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1ai",
+        "topics": [
+            "Elasticities",
+            "Demand & Supply",
+            "Price mechanism",
+            "Government intervention",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1aii",
+        "topics": [
+            "Elasticities",
+            "Demand & Supply",
+            "Price mechanism",
+            "Government intervention",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1aiii",
+        "topics": [
+            "Indirect taxes",
+            "Price mechanism",
+            "Demand & Supply",
+            "Elasticities",
+            "Market structure"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1aiv",
+        "topics": [
+            "Elasticities",
+            "Price mechanism",
+            "Demand & Supply",
+            "Market failure",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1avii",
+        "topics": [
+            "Market structure",
+            "Profit maximisation",
+            "Demand & Supply",
+            "Monopoly",
+            "Oligopoly"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1b",
+        "topics": [
+            "Market power intervention",
+            "Government intervention",
+            "Market structure",
+            "Oligopoly",
+            "Monopoly"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2ai",
+        "topics": [
+            "Low inflation",
+            "Economic activity",
+            "Aggregate demand",
+            "Aggregate supply",
+            "Demand-side policies"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2aiv",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Fixed exchange rates",
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2av",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Fixed exchange rates",
+            "Balance of payments",
+            "Economic activity"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2avi",
+        "topics": [
+            "Fixed exchange rates",
+            "Managed exchange rates",
+            "Floating exchange rates",
+            "Balance of payments",
+            "Government intervention"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2avii",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Fixed exchange rates",
+            "Balance of payments",
+            "Trade protection"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2aviii",
+        "topics": [
+            "Aggregate demand",
+            "Aggregate supply",
+            "AD-AS equilibrium",
+            "Economic activity",
+            "Low inflation"
+        ]
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2b",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Fixed exchange rates",
+            "Government intervention",
+            "Balance of payments"
+        ]
+    },
+    {
+        "identifier": "SPM.1.HL.TZ0.1b",
+        "topics": [
+            "Common pool resources",
+            "Government intervention",
+            "Market failure",
+            "Sustainability",
+            "Demand & Supply"
+        ]
+    },
+    {
+        "identifier": "SPM.1.HL.TZ0.2b",
+        "topics": [
+            "Monetary policy",
+            "Low unemployment",
+            "Demand-side policies",
+            "Economic activity",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "SPM.1.HL.TZ0.3b",
+        "topics": [
+            "Balance of payments",
+            "Economic activity",
+            "Free trade",
+            "Trade protection",
+            "Sustainability"
+        ]
+    },
+    {
+        "identifier": "SPM.1.SL.TZ0.1a",
+        "topics": [
+            "Price ceilings",
+            "Government intervention",
+            "Demand & Supply",
+            "Market failure",
+            "Price mechanism"
+        ]
+    },
+    {
+        "identifier": "SPM.1.SL.TZ0.1b",
+        "topics": [
+            "Price ceilings",
+            "Government intervention",
+            "Demand & Supply",
+            "Price mechanism",
+            "Market failure"
+        ]
+    },
+    {
+        "identifier": "SPM.1.SL.TZ0.2b",
+        "topics": [
+            "Monetary policy",
+            "Low inflation",
+            "Demand-side policies",
+            "Economic activity",
+            "Aggregate demand"
+        ]
+    },
+    {
+        "identifier": "SPM.1.SL.TZ0.3b",
+        "topics": [
+            "Floating exchange rates",
+            "Managed exchange rates",
+            "Fixed exchange rates",
+            "Balance of payments",
+            "Economic growth"
+        ]
+    }
+]

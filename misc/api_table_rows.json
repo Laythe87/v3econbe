@@ -1,0 +1,1766 @@
+[
+    {
+        "identifier": "18M.1.HL.TZ1.1a",
+        "question": "With reference to the concept of excess demand, explain how a decrease in supply of a good would lead to a new market equilibrium."
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.1b",
+        "question": "A government decides to impose an indirect tax on unhealthy drinks. Discuss the consequences for the stakeholders in these markets."
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.2a",
+        "question": "Explain two factors that might give rise to economies of scale for a firm."
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.2b",
+        "question": "Discuss the view that legislation is the best way of dealing with the problem of monopoly power."
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.3a",
+        "question": "Explain the possible impact of an increase in wealth and consumer confidence on aggregate demand."
+    },
+    {
+        "identifier": "18M.1.HL.TZ1.3b",
+        "question": "Examine why, in contrast to the monetarist/new classical model, the economy will not automatically return to the full employment level of output in the Keynesian model."
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.1a",
+        "question": "Explain two reasons why a government might want to subsidize a good or service."
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.1b",
+        "question": "Discuss the view that governments should tax the consumption of gasoline (petroleum)."
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.2a",
+        "question": "Explain why some firms might choose the goal of profit maximization while others might choose to adopt satisficing behaviour."
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.2b",
+        "question": "Discuss whether price will always be lower and output will always be higher in perfect competition compared to monopoly."
+    },
+    {
+        "identifier": "18M.1.HL.TZ2.3b",
+        "question": "Evaluate government policies to deal with the different types of unemployment."
+    },
+    {
+        "identifier": "18M.1.SL.TZ1.2b",
+        "question": "Discuss the view that competitive markets will always achieve allocative efficiency."
+    },
+    {
+        "identifier": "18M.1.SL.TZ1.3b",
+        "question": "Evaluate the view that the best way to reduce income inequality in a country is by using progressive taxation."
+    },
+    {
+        "identifier": "18M.1.SL.TZ1.4a",
+        "question": "Explain how expansionary fiscal policy could be used to close a deflationary (recessionary) gap."
+    },
+    {
+        "identifier": "18M.1.SL.TZ2.1b",
+        "question": "Examine the significance of price elasticity of demand for the decision making of firms and government."
+    },
+    {
+        "identifier": "18M.1.SL.TZ2.3a",
+        "question": "Explain how an increase in investment might lead to economic growth."
+    },
+    {
+        "identifier": "18M.1.SL.TZ2.3b",
+        "question": "Discuss the possible consequences of economic growth on living standards, unemployment and inflation."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2a",
+        "question": "Using Table 1, calculate the unemployment rate."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2b.i",
+        "question": "Using the graph, determine short-run values for the unemployment rate in 2016 and the inflation rate in 2018. Enter your answers in Table 2 below."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2b.ii",
+        "question": "The government in Country Alpha reduces income taxes in 2019.Using information from the graph to support your answer, explain the likely effect on the inflation rate and the unemployment rate."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2c",
+        "question": "The natural rate of unemployment in Country Alpha is 5 %."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2d.i",
+        "question": "The price of oil is expected to rise significantly, causing a sustained increase in energy costs."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2d.ii",
+        "question": "Explain the reason for your answer to part (d) (i)."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2e.i",
+        "question": "Using the data in Table 3, calculate the level of investment."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2e.iii",
+        "question": "The following diagram illustrates the long-run aggregate supply curve (LRAS), short-run aggregate supply curve (SRAS) and aggregate demand curve (AD) for Country Beta before the increase in investment."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2e.iv",
+        "question": "In Country Beta, investment by firms increases in the first quarter of 2019."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2f",
+        "question": "Calculate the real growth rate in 2018 using the figures in Table 4 below."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2g.i",
+        "question": "Calculate the maximum possible increase in gross domestic product (GDP) that could result from the rise in investment."
+    },
+    {
+        "identifier": "18M.3.HL.TZ0.2g.ii",
+        "question": "Country Delta is an open economy with a government sector. Investment rises by $2 billion in both Delta and Beta. Explain how the size of the multiplier and the resulting effect on gross domestic product (GDP) might be different in the two countries."
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.2b",
+        "question": "Discuss whether an oligopolistic firm should collude rather than compete."
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.3a",
+        "question": "Using the concept of the multiplier, explain how an increase in investment might affect aggregate demand."
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.3b",
+        "question": "Discuss the effectiveness of supply-side policies in reducing unemployment."
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.4a",
+        "question": "Explain the potential effects on the economic growth rate from a substantial increase in the number of skilled people of working age entering a country."
+    },
+    {
+        "identifier": "18N.1.HL.TZ0.4b",
+        "question": "Discuss the view that, apart from indicating economic growth rates over time, national income statistics are of little use."
+    },
+    {
+        "identifier": "18N.1.SL.TZ0.1b",
+        "question": "To what extent is advertising the most effective way of increasing the consumption of merit goods?"
+    },
+    {
+        "identifier": "18N.1.SL.TZ0.4b",
+        "question": "To what extent is the use of national income statistics an effective way of comparing the standard of living between countries?"
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3a.i",
+        "question": "Define the term poverty trap indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3a.ii",
+        "question": "Define the term total revenue indicated in bold in the text (paragraph [6])."
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3b",
+        "question": "Using an externalities diagram, explain how the widespread use of solar panels will decrease the negative externalities of consumption caused by the use of kerosene lamps (paragraph [5])."
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3c",
+        "question": "Using a theory of the firm diagram, explain the output and pricing decision of M-Kopa if it chooses to pursue the goal of revenue maximization (paragraph [6])."
+    },
+    {
+        "identifier": "18N.2.HL.TZ0.3d",
+        "question": "Using information from the text/data and your knowledge of economics, examine the extent to which access to credit and appropriate technology can contribute to economic development in Kenya."
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4a.i",
+        "question": "List two components of the Human Development Index (HDI) (paragraph [2])."
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4a.ii",
+        "question": "Define the term monetary policy indicated in bold in the text (paragraph [5])."
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4b",
+        "question": "Using a production possibilities curve (PPC) diagram, explain the effect on economic growth of the \u201cdestruction of much of the country\u2019s physical, social and human capital\u201d (paragraph [1])."
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4c",
+        "question": "Using an AD/AS diagram, explain why the \u201cdecrease in the prices of imports, especially oil\u201d might reduce inflationary pressure (paragraph [5])."
+    },
+    {
+        "identifier": "18N.2.SL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the challenges to economic growth and economic development faced by Burundi."
+    },
+    {
+        "identifier": "18N.3.HL.TZ0.3c",
+        "question": "Calculate the rate of consumer price inflation in 2016."
+    },
+    {
+        "identifier": "18N.3.HL.TZ0.3d",
+        "question": "Using the GDP deflator, calculate the percentage change in real GDP between 2014 and 2015."
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.1b",
+        "question": "Evaluate the view that monopoly is an undesirable market structure as it fails to achieve productive and allocative efficiency."
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.2a",
+        "question": "Explain why price elasticity of demand varies along the length of a straight-line demand curve."
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.2b",
+        "question": "Examine the significance of price elasticity of demand for the decision-making of firms and governments.\u00a0"
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.3a",
+        "question": "Explain how a deflationary gap might occur."
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.3b",
+        "question": "Using the monetarist/new classical model and the Keynesian model, discuss the view that increases in aggregate demand will inevitably be inflationary."
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.4a",
+        "question": "Explain how government spending might promote greater equity in an economy."
+    },
+    {
+        "identifier": "19M.1.HL.TZ1.4b",
+        "question": "Evaluate the view that government policies to promote greater equity will always have a negative effect on efficiency."
+    },
+    {
+        "identifier": "19M.1.HL.TZ2.1a",
+        "question": "Using an appropriate externalities diagram, explain why a government might decide to impose a price floor on a demerit good."
+    },
+    {
+        "identifier": "19M.1.HL.TZ2.2b",
+        "question": "Examine the role of barriers to entry in making monopoly a less desirable market structure than perfect competition."
+    },
+    {
+        "identifier": "19M.1.HL.TZ2.3a",
+        "question": "Explain how an increase in unemployment might lead to a loss of gross domestic product (GDP) and a budget deficit."
+    },
+    {
+        "identifier": "19M.1.HL.TZ2.3b",
+        "question": "Discuss the view that there will always be a trade-off between the unemployment rate and the inflation rate."
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.1b",
+        "question": "Examine the view that the best allocation of resources, from society\u2019s point of view, occurs where the marginal private benefit equals the marginal private cost."
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.2a",
+        "question": "Explain why a government might decide to impose a price ceiling on goods and services such as essential foods or rented housing."
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.3a",
+        "question": "Explain how aggregate demand in an economy might be affected by a rise in the exchange rate and a decrease in the income of major trading partners."
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.3b",
+        "question": "To what extent is expansionary fiscal policy the best policy to achieve a reduction in the rate of unemployment?"
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.4a",
+        "question": "Explain the role of improved productivity in achieving economic growth."
+    },
+    {
+        "identifier": "19M.1.SL.TZ1.4b",
+        "question": "Discuss the view that economic growth can only be achieved at the expense of other macroeconomic objectives such as a low and stable rate of inflation and equity in the distribution of income."
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.1b",
+        "question": "Discuss the view that the provision of subsidies by the government on goods such as agricultural products will always be beneficial to stakeholders."
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.2b",
+        "question": "Discuss the view that imposing an indirect tax on gasoline (petrol) is the most effective way of reducing the market failure caused by cars."
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.3a",
+        "question": "Explain how increased investment by the government in education and training can affect both aggregate demand and aggregate supply."
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.3b",
+        "question": "Evaluate the view that inflationary pressures in an economy are best reduced using supply-side policies."
+    },
+    {
+        "identifier": "19M.1.SL.TZ2.4b",
+        "question": "Discuss the view that economies will always return to the full employment level of output in the long run."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.1a.i",
+        "question": "Define the term dumping indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.1b",
+        "question": "Using a tariff diagram, explain the effect of the \u201cpreliminary tariffs\u201d on Canadian consumers of drywall (paragraph [3])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.1c",
+        "question": "Using a demand and supply diagram, explain how the \u201cimposition of the preliminary tariff\u201d may have affected the market for new homes built in Canada (paragraph [4])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.1d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the effect of the tariff on drywall on different stakeholders."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2a.i",
+        "question": "List two functions of the central bank (paragraph [2])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2a.ii",
+        "question": "Define the term fiscal policy indicated in bold in the text (paragraph [5])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2b",
+        "question": "Using an exchange rate diagram, explain how the central bank might depreciate the value of the rupee\u00a0(paragraph [3])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2c",
+        "question": "Explain the difference between a current account deficit and a budget deficit (paragraph [5])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.2d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the effects of the increasing current account deficit on Pakistan\u2019s economy."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3a.i",
+        "question": "Define the term interest rates indicated in bold in the text (paragraph [5])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3a.ii",
+        "question": "Describe the nature of foreign direct investment (paragraph [6])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3b",
+        "question": "Using information from the text, explain two reasons why Chinese multinational corporations (MNCs) are investing in Bolivia."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3c",
+        "question": "Using an externalities diagram, explain how the Chinese infrastructure projects have caused negative externalities (paragraph [6])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.3d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the possible effects of Chinese involvement on economic growth and development in the Bolivian economy.\u00a0"
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4a.i",
+        "question": "Define the term investment indicated in bold in the text\u00a0(paragraph [2])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4a.ii",
+        "question": "Define the term productivity indicated in bold in the text (paragraph [5])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4b",
+        "question": "Using an AD/AS diagram, explain how expansionary monetary policy might lead to economic growth (paragraph [1])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4c",
+        "question": "Explain the difference between economic growth and economic development (paragraph [7])."
+    },
+    {
+        "identifier": "19M.2.HL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the extent to which continued economic growth may lead to economic development in Kenya."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1a.i",
+        "question": "Define the term excess demand indicated in bold in the text (paragraph [3])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1a.ii",
+        "question": "Define the term structural unemployment indicated in bold in the text (paragraph [4])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1b",
+        "question": "Using a supply and demand diagram and data from the text, explain how a \u201cdisequilibrium in the domestic US tinplate steel market\u201d would occur if there were no imports (paragraph [3])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1c",
+        "question": "Using an international trade diagram, explain the effect of a tariff on the imports of tinplate steel\u00a0(paragraph [1])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.1d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss possible economic impacts of the tariff on tinplate steel."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3a.i",
+        "question": "Define the term concessional long-term loans indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3a.ii",
+        "question": "Define the term real gross domestic product (GDP) indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3b",
+        "question": "Explain two possible disadvantages for Bhutan in receiving India\u2019s tied aid (paragraph [3])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3c",
+        "question": "Using a production possibilities curve (PPC) diagram, explain how rising numbers of university graduates will affect Bhutan\u2019s potential output (paragraph [5])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.3d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the government policies being used to promote economic development in Bhutan."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4a.i",
+        "question": "Define the term absolute poverty indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4a.ii",
+        "question": "Define the term foreign direct investment (FDI) indicated in bold in the text (paragraph [4])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4b",
+        "question": "Explain two reasons why Chinese companies may have been attracted into Peru (paragraph [4])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4c",
+        "question": "Using a poverty cycle diagram, explain how increased foreign direct investment might break the cycle (paragraph [4])."
+    },
+    {
+        "identifier": "19M.2.SL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the factors that may allow Peru to continue to achieve high rates of economic growth in the future."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2a",
+        "question": "Sketch and label a diagram to illustrate comparative advantage between Country X and Country Y on Figure 4."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2b",
+        "question": "Outline the reason why Country X should specialize in the production of apples and Country Y should specialize in the production of bananas."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2d",
+        "question": "Calculate the change in expenditure on imported oranges as a result of the increase in demand."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2e.i",
+        "question": "Calculate the change in consumer surplus in Country Z as a result of the increase in demand for oranges."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2e.ii",
+        "question": "Calculate the change in social (community) surplus as a result of the increase in demand for oranges."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2f",
+        "question": "State one administrative barrier that Country Z could use in order to restrict imports."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2g",
+        "question": "Explain two possible economic consequences for the eurozone if the euro appreciates."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2h",
+        "question": "Calculate the quantity of EU\u20ac she will receive for her US$300\u2009000."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2i",
+        "question": "Calculate, in US$, the loss made by Tanya as a result of these transactions."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.2j",
+        "question": "Explain two reasons why a government might prefer a floating exchange rate system for its currency."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3a",
+        "question": "Calculate the unemployment rate in Fairland using Table 1."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3b",
+        "question": "Outline two difficulties in measuring unemployment."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3c",
+        "question": "Draw and label a curve that illustrates Fairland\u2019s minimum wage on Figure 6."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3d",
+        "question": "Calculate the resulting unemployment among the low-wage workers."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3e.ii",
+        "question": "Fred is a low-wage worker in Fairland. As a result of the minimum wage his income will increase from $15\u2009000 per year to $19\u2009000 per year."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3f",
+        "question": "Using an AD/AS diagram to support your answer, explain the mechanism through which monetary policy can help an economy reduce the level of unemployment."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3g",
+        "question": "State two interventionist supply-side policies that are likely to increase the demand for low-wage labour in Fairland."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3h",
+        "question": "State two market-based supply-side policies that are likely to increase the supply of labour in Fairland."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3i",
+        "question": "Using this information, calculate the value of the Keynesian multiplier."
+    },
+    {
+        "identifier": "19M.3.HL.TZ0.3j",
+        "question": "Using your answer to part (i), calculate the increase in government spending necessary to increase nominal GDP by $100 billion."
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.1b",
+        "question": "Discuss the significance of price elasticity of demand (PED) for a government imposing an indirect tax on a good."
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.2b",
+        "question": "Discuss the view that barriers to entry in a monopoly will always lead to abnormal profits in the long run."
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.3a",
+        "question": "Explain the impact that a cut in taxation and an increase in government spending might have on the circular flow of income."
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.3b",
+        "question": "Discuss whether the real gross national income (GNI) per capita of a country is a good indicator of its standard of living."
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.4a",
+        "question": "Explain the effect an increase in investment might have on real gross domestic product (GDP) using the Keynesian multiplier."
+    },
+    {
+        "identifier": "19N.1.HL.TZ0.4b",
+        "question": "Discuss the view that interventionist supply-side policies are the most effective way for a government to achieve economic growth."
+    },
+    {
+        "identifier": "19N.1.SL.TZ0.2b",
+        "question": "Discuss the implications of the direct provision of public goods by a government."
+    },
+    {
+        "identifier": "19N.1.SL.TZ0.4a",
+        "question": "Explain, using a production possibilities curve (PPC) diagram, an increase in the actual output of an economy."
+    },
+    {
+        "identifier": "19N.1.SL.TZ0.4b",
+        "question": "Discuss the view that economic growth always leads to a rise in living standards."
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4a.i",
+        "question": "Define the term economic growth indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4a.ii",
+        "question": "Define the term diversification indicated in bold in the text (paragraph [5])."
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4b",
+        "question": "Using a demand and supply diagram, explain why the increase in the minimum wage might affect Cambodia\u2019s garment manufacturing competitiveness against other countries in the region\u00a0(paragraph [4])."
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4c",
+        "question": "Using an externalities diagram, explain why the garment industry is a source of market failure (paragraph [8])."
+    },
+    {
+        "identifier": "19N.2.HL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate export promotion as a strategy for achieving economic development in Cambodia."
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1a.i",
+        "question": "Define the term quota indicated in bold in the text (paragraph [4])."
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1a.ii",
+        "question": "Define the term sustainability indicated in bold in the text (paragraph [6])."
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1b",
+        "question": "Using an AD/AS diagram, explain the impact of the trade agreement between Japan and the EU (JEEPA) on Japan\u2019s economic growth (paragraph [1])."
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1c",
+        "question": "Using an international trade diagram, explain the likely impact of Japan \u201cremoving the current 30\u2009% tariff\u201d on the level of cheddar cheese imports. (paragraph [4])."
+    },
+    {
+        "identifier": "19N.2.SL.TZ0.1d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the possible consequences of the trade agreement between Japan and the EU (JEEPA)."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2h.i",
+        "question": "Using the information in Table 2 for Country B calculate nominal GDP in 2014. Enter your result in Table 2."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2h.ii",
+        "question": "Using the information in Table 2 for Country B calculate nominal GNI in 2015. Enter your result in Table 2."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2i",
+        "question": "Using the information in Table 2 for Country B, determine real GDP in 2014 and in 2015. Enter your results in Table 2."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2j",
+        "question": "Using the information in Table 2 for Country B, calculate the rate of economic growth between 2014 and 2015."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.2k",
+        "question": "The data in Table 2 suggest that Country B may have attracted significant foreign direct investment (FDI)."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3a.i",
+        "question": "If a visitor to Gardia from the US buys a towel that costs 23 gamma, calculate the cost in US$."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3a.iii",
+        "question": "State two factors that could cause Gardia\u2019s current account to be in deficit, even though its balance of trade in goods is in surplus."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3a.iv",
+        "question": "Determine the size of Gardia\u2019s current account surplus/deficit when the sum of the financial and capital accounts is US$ 2 billion."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3b",
+        "question": "Gardia is aiming to increase its economic growth rate. Explain two sources of economic growth for economically less developed countries."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3c",
+        "question": "Calculate the additional cost of paying back the loan in gamma in 2019, due to the interest and the change in the exchange rate."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3d",
+        "question": "Calculate the equilibrium exchange rate for the US$ in terms of the gamma."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3e",
+        "question": "Plot and label the new supply curve on Figure 2."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3f.i",
+        "question": "Using Figure 2, calculate how many US$ are needed to buy one gamma at the new exchange rate."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3f.ii",
+        "question": "State two reasons that could have caused an increase in the supply of US$."
+    },
+    {
+        "identifier": "19N.3.HL.TZ0.3g",
+        "question": "Gardia\u2019s investment (in plant and equipment) increased by 11 million gamma in the last month. In the same month, its government spending decreased by 8 million gamma. It has been estimated that the marginal propensity to consume (MPC) on domestic goods and services in Gardia is 0.75."
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.1a",
+        "question": "Explain how knowledge of price elasticity of demand could be used by a firm that is considering changing the price of its product."
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.1b",
+        "question": "Discuss how the introduction of a subsidy in a market will affect consumers, producers and the government."
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.2a",
+        "question": "Explain how a natural monopoly may arise."
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.2b",
+        "question": "Discuss how governments restrict monopoly power."
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.3a",
+        "question": "Explain why there is a possible trade-off between the unemployment rate and the inflation rate in the short run."
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.3b",
+        "question": "Discuss the view that the redistribution of income is the most important impact that inflation has on an economy."
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.4a",
+        "question": "Explain why measuring unemployment in a country is difficult.\u00a0"
+    },
+    {
+        "identifier": "20N.1.HL.TZ0.4b",
+        "question": "Discuss whether the most important consequence of unemployment is a loss of income for individuals."
+    },
+    {
+        "identifier": "20N.1.SL.TZ0.1b",
+        "question": "Discuss whether government regulation is the most effective way to deal with negative externalities of consumption."
+    },
+    {
+        "identifier": "20N.1.SL.TZ0.2a",
+        "question": "Explain the impact of a price floor on market outcomes."
+    },
+    {
+        "identifier": "20N.1.SL.TZ0.2b",
+        "question": "Discuss the consequences for different stakeholders when the government imposes a price ceiling on a market."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1a.i",
+        "question": "Define the term interest rate indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1a.ii",
+        "question": "List two components of the financial account (paragraph [4])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1b",
+        "question": "Using an exchange rate diagram, explain how South Korea\u2019s current account surplus could have \u201chelped increase the South Korean won\u2019s value\u201d (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1c",
+        "question": "Using an AD/AS diagram, explain how the use of fiscal policy could lower \u201cthe high rates of youth unemployment\u201d in South Korea (paragraph [5])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.1d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the possible implications on South Korea\u2019s economy of a current account surplus."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2a.i",
+        "question": "Define the term free trade area indicated in bold in the text (paragraph [1])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2a.ii",
+        "question": "Define the term quotas indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2b",
+        "question": "Using price elasticity of demand (PED) data from the text and the J-curve effect, explain the most likely impact of \u201cthe falling value of the Australian dollar\u201d on Australia\u2019s current account (paragraph [4])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2c",
+        "question": "Using an international trade diagram, explain how \u201cincreased quotas for the export of rice to Japan\u201d will affect the price of rice in Japan (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.2d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the view that free trade is beneficial to Japan\u2019s economy."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4a.i",
+        "question": "Define the term absolute advantage indicated in bold in the text (paragraph [3])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4a.ii",
+        "question": "Define the term asymmetric information indicated in bold in the text (paragraph [6])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4b",
+        "question": "Using a costs diagram, explain how the expansion of the coconut industry could lead to economies of scale (paragraph [4])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4c",
+        "question": "Using a production possibility curve (PPC) diagram, explain how damage to Fiji\u2019s infrastructure has affected its production possibilities (paragraph [1])."
+    },
+    {
+        "identifier": "20N.2.HL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the view that government intervention is the best way to achieve economic development in Fiji."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.1a.i",
+        "question": "Define the term budget deficit indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.1a.ii",
+        "question": "Define the term gross domestic product (GDP) indicated in bold in the text (paragraph [3]).\u00a0"
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.1b",
+        "question": "Using an exchange rate diagram, explain how raising interest rates would \u201cstop the fall in the peso\u2019s value\u201d (paragraph [4])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.1c",
+        "question": "Using an AD/AS diagram, explain how the peso\u2019s weakness is \u201craising inflation\u201d (paragraph [6])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.2a.i",
+        "question": "Define the term tariff indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.2b",
+        "question": "Using an international trade diagram, explain the outcome on US producers of the introduction of a tariff on imports from China (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.2c",
+        "question": "Using an AD/AS diagram, explain the desired impact of China\u2019s \u201ceased monetary policy\u201d on its economic growth (paragraph [5])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.2d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the arguments for and against the trade protection measures imposed by the US on China."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3a.i",
+        "question": "State two functions of the International Monetary Fund (IMF) (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3a.ii",
+        "question": "Define the term human capital indicated in bold in the text (paragraph [5])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3b",
+        "question": "Using a poverty cycle diagram, explain how the government of Pakistan could intervene to \u201cbreak out of the poverty cycle\u201d (paragraph [3])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3c",
+        "question": "Using an externalities diagram, explain how \u201cgreater access to education\u201d for girls in Pakistan could reduce market failure (paragraph [5])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.3d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the potential impact of the IMF and the World Bank on economic development in Pakistan."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4a.i",
+        "question": "State two functions of the World Trade Organization (WTO) (paragraph [1])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4a.ii",
+        "question": "Define the term inflation indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4b",
+        "question": "Using a Lorenz curve diagram, explain the possible impact on the distribution of income in the Philippines when \u201cthe income tax for the highest income earners has been raised from 30\u2009% to 35\u2009%\u201d (paragraph [4])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4c",
+        "question": "Using an AD/AS diagram, explain the impact on the potential output of the Philippines of the government increasing its \u201cspending on new airports, roads and bridges\u201d (paragraph [4])."
+    },
+    {
+        "identifier": "20N.2.SL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the use of export promotion as a means of achieving economic development in the Philippines."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.1d",
+        "question": "State two assumed characteristics of a monopoly."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.1e",
+        "question": "Explain two reasons why a monopoly may be considered desirable for an economy."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.1g.ii",
+        "question": "Sketch and label a diagram to illustrate the long-run equilibrium for a firm in monopolistic competition."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2a.i",
+        "question": "Calculate the cost of the typical basket in 2016."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2a.ii",
+        "question": "The cost of the typical basket was $50 in 2017. Calculate the consumer price index (CPI) for 2017."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2a.iii",
+        "question": "The consumer price index for 2014 was 101.23. Calculate the rate of inflation between 2014 and 2015 (the base year)."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2d.i",
+        "question": "In 2019, nominal GDP was $102\u2009874.55 million. Using data from Table 2, identify whether Country A experienced inflation or deflation or disinflation in 2019."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2d.ii",
+        "question": "Using data from Table 2, state the reason why there is a difference between the real GDP growth rate and the real GDP per capita growth rate between 2015 and 2019."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2d.iii",
+        "question": "An economist forecasts that the real GDP growth rate in 2020 will be 3.41\u2009%. Using the data in Table 2, calculate the forecast for real GDP ($ million) in 2020."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2e.i",
+        "question": "Calculate the estimated value of the multiplier used by the economist."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.2f.i",
+        "question": "Plot and label the production possibility curves for Country J and for Country H, assuming constant opportunity costs, on Figure 4."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.3a.i",
+        "question": "Calculate the value of the Mexican peso (US$ per MX$) in 2015. Enter your result in Table 3."
+    },
+    {
+        "identifier": "20N.3.HL.TZ0.3a.ii",
+        "question": "Using Table 3, state one possible effect on Mexican consumers and one possible effect on Mexican producers from the change in the value of the Mexican peso (US$ per MX$) between 2014 and 2016."
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.1a",
+        "question": "Explain why governments impose price floors in the market for agricultural products."
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.2a",
+        "question": "Explain why a monopolistically competitive firm can make economic (abnormal) profit in the short run, but not in the long run."
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.2b",
+        "question": "Discuss the consequences of a perfectly competitive market becoming a monopoly market."
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.3a",
+        "question": "Explain two causes of demand-pull inflation."
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.3b",
+        "question": "Evaluate the effectiveness of interventionist supply-side policies in reducing demand-pull inflation."
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.4a",
+        "question": "Explain two causes of structural unemployment."
+    },
+    {
+        "identifier": "21M.1.HL.TZ1.4b",
+        "question": "Discuss the consequences of different types of unemployment."
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.1a",
+        "question": "Explain why governments provide subsidies."
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.2b",
+        "question": "Discuss the view that governments should always try to prevent the creation of barriers to entry in a market."
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.3a",
+        "question": "Explain the causes of cost-push inflation."
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.3b",
+        "question": "Discuss the view that deflation is more harmful than inflation."
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.4a",
+        "question": "Explain how the Lorenz curve and the Gini coefficient are used to measure differences in income inequality between countries."
+    },
+    {
+        "identifier": "21M.1.HL.TZ2.4b",
+        "question": "Discuss the view that taxation is the most effective means of achieving equity in the distribution of income."
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.1b",
+        "question": "Evaluate the view that the threat to sustainability, caused by economic activity requiring the use of fossil fuels, is best addressed through the use of carbon taxes."
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.2a",
+        "question": "Explain two reasons why a government might impose indirect taxes."
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.3a",
+        "question": "Explain how the size of the circular flow of income in an economy is likely to be affected by a decrease in the rate of interest."
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.3b",
+        "question": "Evaluate the effectiveness of fiscal policy as a means of achieving long-term economic growth."
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.4a",
+        "question": "Explain how aggregate demand is likely to be affected by an increase in the wealth of consumers and an increase in business confidence."
+    },
+    {
+        "identifier": "21M.1.SL.TZ1.4b",
+        "question": "Evaluate the effectiveness of monetary policy in reducing an economy\u2019s rate of unemployment."
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.1a",
+        "question": "Explain why the price elasticity of demand for primary commodities is often relatively low while the price elasticity of demand for manufactured goods is often relatively high."
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.2b",
+        "question": "Discuss the view that tradable permits are more effective than taxes in reducing pollution."
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.3a",
+        "question": "Explain why cyclical (demand-deficient) unemployment may occur in an economy."
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.3b",
+        "question": "Evaluate the effectiveness of interventionist supply-side policies in reducing the level of unemployment in an economy."
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.4a",
+        "question": "Explain how expansionary monetary policy could be used to close a deflationary (recessionary) gap."
+    },
+    {
+        "identifier": "21M.1.SL.TZ2.4b",
+        "question": "Evaluate the effectiveness of monetary policy in reducing an economy\u2019s rate of inflation."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.1a.ii",
+        "question": "Define the term free trade indicated in bold in the text (paragraph [1])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.1b",
+        "question": "Using an AD/AS diagram, explain how removing \u201cthe import quota will reduce the inflation rate in the Philippines\u201d (paragraph [5])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.1c",
+        "question": "Using a perfect competition diagram, explain whether farmers in the Philippines are making an economic profit or loss (Table 1)."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.1d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the impact on the economy in the Philippines of removing the rice quota."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2a.i",
+        "question": "Define the term fixed exchange rate indicated in bold in the text (paragraph [1])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2a.ii",
+        "question": "Define the term monetary policy indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2b",
+        "question": "Using an exchange rate diagram, explain why the \u201cwidening trade deficit in services\u201d could lead to a depreciation of the renminbi (paragraph [3])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2c",
+        "question": "Using an AD/AS diagram, explain how \u201cincreasing China\u2019s interest rate\u201d could affect its economic growth (paragraph [5])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.2d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the view that a depreciating currency is good for the Chinese economy."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3a.i",
+        "question": "Define the term gross domestic product (GDP) per capita indicated in bold in the text (paragraph [1])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3a.ii",
+        "question": "List two components of the Human Development Index (HDI) (paragraph [1])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3b",
+        "question": "Using an externalities diagram, explain the benefits of hygiene and sanitation education programmes (paragraph [5])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3c",
+        "question": "Using a production possibilities curve (PPC) diagram, explain how the production possibilities (potential output) of the DRC might be affected if there were greater access to electricity (paragraph [4])."
+    },
+    {
+        "identifier": "21M.2.HL.TZ0.3d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the effectiveness of interventionist policies as a means of achieving economic development in the DRC."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1a.i",
+        "question": "Define the term trade war indicated in bold in the text (paragraph [1])"
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1a.ii",
+        "question": "Define the term consumption indicated in bold in the text (paragraph [3])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1b",
+        "question": "Using an international trade diagram, explain how US tariffs could affect the export of Chinese steel and aluminium to the US (paragraph [2])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1c",
+        "question": "Using a demand and supply diagram, explain how reduced tariffs on \u201cimported factors of production\u201d would affect the price of Chinese goods (paragraph [7])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.1d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the impacts of free trade measures on China\u2019s economy."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2a.i",
+        "question": "Define the term current account indicated in bold in the text (paragraph [1])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2a.ii",
+        "question": "Define the term depreciation indicated in bold in the text\u00a0(paragraph [4])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2b",
+        "question": "Using an AD/AS diagram, explain how an increase in oil prices \u201ccould worsen inflationary pressures\u201d (paragraph [4])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2c",
+        "question": "Using an exchange rate diagram, explain how higher interest rates could \u201cprotect the rupee from further depreciation\u201d (paragraph [5])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.2d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the possible economic consequences on the Indian economy of a depreciating rupee."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3a.i",
+        "question": "Define the term recession indicated in bold in the text (paragraph [1])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3a.ii",
+        "question": "Define the term privatization indicated in bold in the text (paragraph [2])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3b",
+        "question": "Using a demand and supply diagram, explain the impact on households of \u201cremoving some subsidies on food\u201d (paragraph [5])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3c",
+        "question": "Using a Lorenz curve diagram, explain the likely impact on income distribution of \u201cplans to encourage investment in rural areas\u201d\u00a0 (paragraph [5])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.3d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the effectiveness of market-oriented policies in achieving economic development in Angola."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4a.i",
+        "question": "Define the term economic growth indicated in bold in the text (paragraph [1])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4a.ii",
+        "question": "Define the term poverty trap indicated in bold in the text\u00a0(paragraph [4])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4b",
+        "question": "Using an AD/AS diagram, explain how the construction of the China\u2013Laos railway will contribute to economic growth in Laos (paragraph [1])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4c",
+        "question": "Using an externalities diagram, explain why the construction of dams on the Mekong River might lead to market failure (paragraph [2])."
+    },
+    {
+        "identifier": "21M.2.SL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the role of foreign direct investment in promoting economic development in Laos."
+    },
+    {
+        "identifier": "21M.3.HL.TZ0.1e",
+        "question": "Country D is an economically less developed country that specializes in the production of primary products.\u00a0"
+    },
+    {
+        "identifier": "21M.3.HL.TZ0.2c",
+        "question": "Table 3 provides information relating to the labour market in the country of Buranda."
+    },
+    {
+        "identifier": "21M.3.HL.TZ0.2e",
+        "question": "Identify a period in which Country Y experienced disinflation."
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.1a",
+        "question": "Explain why merit goods tend to be under-provided in a free market."
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.1b",
+        "question": "Evaluate the use of carbon taxes to reduce threats to sustainability."
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.2a",
+        "question": "Explain why producers in an oligopolistic market might choose to engage in non-price competition."
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.2b",
+        "question": "Evaluate the view that the use of legislation and regulation by government is the most effective way to control monopoly power."
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.3a",
+        "question": "Explain how rising commodity prices and wages might lead to cost-push inflation."
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.3b",
+        "question": "Discuss the possible consequences of deflation for an economy."
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.4a",
+        "question": "Explain how a better trained and educated labour force might affect economic growth."
+    },
+    {
+        "identifier": "21N.1.HL.TZ0.4b",
+        "question": "Discuss the view that economic growth always leads to rising living standards."
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.1a",
+        "question": "Explain how a decrease in income might affect the demand for normal goods and the demand for inferior goods."
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.1b",
+        "question": "Discuss the significance of income elasticity of demand for producers of primary products and producers of manufactured goods when incomes are rising."
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.2a",
+        "question": "Explain the impact on consumers, producers and the government of a price floor being introduced in an agricultural market."
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.3b",
+        "question": "Evaluate the view that fiscal policy is the best way to reduce unemployment."
+    },
+    {
+        "identifier": "21N.1.SL.TZ0.4b",
+        "question": "Evaluate the view that progressive income tax is the best way to increase equity in an economy."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1a.i",
+        "question": "Define the term gross domestic product indicated in bold in the text (paragraph [4])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1a.ii",
+        "question": "Define the term current account surplus indicated in bold in the text\u00a0(paragraph [7])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1b",
+        "question": "Using an exchange rate diagram, explain how a decrease in the interest rate might influence the value of the Thai baht (paragraph [6])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1c",
+        "question": "Using a production possibilities curve (PPC) diagram, explain how the importing of \u201cnew technology and capital equipment\u201d might affect Thailand\u2019s production possibilities (paragraph [3])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.1d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the implications of the strong Thai baht on Thailand\u2019s economy."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2a.i",
+        "question": "Define the term tariffs indicated in bold in the text (paragraph [5])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2a.ii",
+        "question": "State two functions of the World Trade Organization (WTO) (paragraph [6])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2b",
+        "question": "Using a demand and supply diagram for processed food, explain how the EU\u2019s tariff on palm oil might impact the market for processed food in the EU (paragraph [5])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2c",
+        "question": "Using a production possibilities curve (PPC) diagram to illustrate comparative advantage, explain why the EU would export cars to Indonesia and Indonesia would export clothing to the EU (paragraph [2])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.2d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the economic effects on Indonesia of establishing a free trade agreement with the EU."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3a.i",
+        "question": "Define the term foreign direct investment indicated in bold in the text (paragraph [3])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3a.ii",
+        "question": "Define the term human capital indicated in bold in the text\u00a0(paragraph [5])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3b",
+        "question": "Using a demand and supply diagram, explain how a subsidy changes the consumer surplus for a good (paragraph [6])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3c",
+        "question": "Using a Lorenz curve, explain how a progressive tax system could change Vanuatu\u2019s income distribution (paragraph [7])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.3d",
+        "question": "Using information from the text/data and your knowledge of economics, discuss the effectiveness of foreign aid in achieving economic development in Vanuatu."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4a.i",
+        "question": "Define the term multinational corporations indicated in bold in the text (paragraph [5])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4a.ii",
+        "question": "Define the term green GDP indicated in bold in the text (paragraph [7])."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4b",
+        "question": "Using a business cycle diagram from 2010 to 2019, explain how cyclical unemployment may have changed during the economic boom (paragraph [1]) and the recession (paragraph [2]) in Brazil."
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4c",
+        "question": "Using an externalities diagram, explain how manufacturing companies in Brazil are contributing to market failure\u00a0(paragraph [7]).\u00a0"
+    },
+    {
+        "identifier": "21N.2.HL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the impact of market-oriented policies on economic development in Brazil."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1a.i",
+        "question": "Define the term trade war indicated in bold in the text (paragraph [1])."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1a.ii",
+        "question": "List two functions of the World Trade Organization (WTO) (paragraph [2])."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1b",
+        "question": "Using a tariff diagram, explain the likely effect on consumer surplus of a 25\u2009% tariff on all wooden furniture imported into the US (paragraph [5])."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1c",
+        "question": "Using a foreign exchange diagram, explain the possible effect of China\u2019s large current account surplus in 2007 on the exchange rate of China\u2019s currency (the renminbi) (paragraph [6])."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.1d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate China\u2019s use of subsidies as a form of trade protection."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.4a.ii",
+        "question": "Define the term human capital indicated in bold in the text (paragraph [7])."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.4b",
+        "question": "Using an AD/AS diagram, explain how \u201clower prices for food and raw materials\u201d might put downward pressure on inflation (paragraph [1])."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.4c",
+        "question": "Using a Lorenz curve diagram, explain what is meant by an \u201cincrease in income inequality from 2015 to 2019\u201d (paragraph [6])."
+    },
+    {
+        "identifier": "21N.2.SL.TZ0.4d",
+        "question": "Using information from the text/data and your knowledge of economics, evaluate the impact on economic development of the Tanzanian government\u2019s policy of spending on infrastructure projects.\u00a0"
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2a",
+        "question": "Using the data in Table 2, calculate factor income sent (paid) abroad in 2019."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2b",
+        "question": "If the government increased expenditures by K$21 billion, calculate the new level of GDP achieved."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2c",
+        "question": "Explain two possible positive consequences of economic growth in Kanyaland."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2d",
+        "question": "In many developing countries GNI figures are lower than GDP figures. Outline how this may be due to the high levels of foreign direct investment (FDI) in developing countries."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2g",
+        "question": "Using Table 3, calculate the rate of inflation in 2017 and in 2018."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2h",
+        "question": "With reference to the CPI data in Table 3, describe the most likely monetary policy response adopted at the end of 2018 by the central bank of Kanyaland."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2i",
+        "question": "Using Table 4, identify the marginal tax rate for Rufus."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.2j",
+        "question": "Using Table 4,\u00a0calculate the average tax rate for Sammy."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.3b",
+        "question": "State one example of a debit item from the financial account of the balance of payments."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.3c",
+        "question": "Using Table 5, calculate the value of net current transfers for Laylaland in 2020."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.3d",
+        "question": "Using Table 5, calculate the net exports of goods and services for Laylaland in 2020."
+    },
+    {
+        "identifier": "21N.3.HL.TZ0.3l",
+        "question": "Explain how the increase in world demand for quinoa would likely affect the current account balance of Proteinland."
+    },
+    {
+        "identifier": "22M.1.HL.TZ0.1a",
+        "question": "Distinguish between perfect competition and monopolistic competition."
+    },
+    {
+        "identifier": "22M.1.HL.TZ0.1b",
+        "question": "Using real-world examples, discuss the impact of large firms having significant market power."
+    },
+    {
+        "identifier": "22M.1.HL.TZ0.3a",
+        "question": "Countries often specialize and trade according to the theory of comparative advantage. Explain the limitations of this approach."
+    },
+    {
+        "identifier": "22M.1.HL.TZ0.3b",
+        "question": "Using real-world examples, discuss the advantages and disadvantages for a country of being a member of a trading bloc.\u00a0"
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.1a",
+        "question": "Governments intervene in markets to support firms and to promote equity. Explain one policy that could be used to support firms and one policy that could be used to promote equity."
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.1b",
+        "question": "Using real-world examples, evaluate the effects for stakeholders of a government imposing an indirect tax on a particular good."
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.2a",
+        "question": "Explain how the use of supply-side policies might encourage greater domestic competition and improve the international competitiveness of a country."
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.2b",
+        "question": "Using real-world examples, evaluate the view that the use of interventionist supply-side policies is the most effective way of reducing a country\u2019s rate of unemployment."
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.3a",
+        "question": "Explain how political and social factors can act as barriers to economic growth and economic development."
+    },
+    {
+        "identifier": "22M.1.SL.TZ0.3b",
+        "question": "Using real-world examples, discuss the significance of economic barriers for a country\u2019s economic growth and economic development."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2a.i",
+        "question": "Define the term gross domestic product (GDP) indicated in bold in the text (Text D, paragraph [1])."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2a.ii",
+        "question": "List two dimensions of the Inequality adjusted Human Development Index (IHDI) (Text D, paragraph [3])."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2b.i",
+        "question": "Using the information in Table 3, calculate the change in Sierra Leone\u2019s current account balance from 2017 to 2018."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2b.ii",
+        "question": "Using the information in Table 3, calculate Sierra Leone\u2019s rate of economic growth between 2017 and 2018."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2c",
+        "question": "Using an exchange rate diagram, explain how the fall in export revenue contributed to the depreciation of the leone (Text D, paragraph [4])."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2d",
+        "question": "Using an AD/AS diagram, explain how the increase in the price of fuel might have contributed to inflation (Text D, paragraph [5])."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2e",
+        "question": "Using a poverty cycle diagram, explain how the provision of free primary and secondary education may help households break the poverty cycle (Text E, paragraph [2])."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2f",
+        "question": "Using a demand and supply diagram, explain how modern farming practices could affect the market for rice (Text E, paragraph [3])."
+    },
+    {
+        "identifier": "22M.2.SL.TZ0.2g",
+        "question": "Using information from the texts/data and your knowledge of economics, evaluate the impact of government intervention in promoting economic growth and economic development in Sierra Leone."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.i",
+        "question": "Using the information provided in Table 1, calculate the rate of unemployment for Burundi in 2019."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.ii",
+        "question": "Explain why dependence on primary sector production may be considered a barrier to economic development."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.iii",
+        "question": "Using the information in Figure 1, calculate the price elasticity of demand for gold in Burundi when price increases from US$1500 per oz to US$1800 per oz."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.iv",
+        "question": "Using the information in Figure 1, calculate the change in the value of Burundi\u2019s gold exports resulting from the increase in the price of gold from US$1500 per oz to US$1800 per oz."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.vi",
+        "question": "Calculate the amount of VAT which was paid on the purchase of this equipment."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1a.vii",
+        "question": "Sketch an AD/AS diagram to illustrate the possible effect on the Burundian economy in the long run if the government reduces the rate of corporate income tax from 30\u2009% to 26\u2009%."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.1b",
+        "question": "Using the text/data provided and your knowledge of economics, recommend a policy which could be introduced by the government of Burundi to reduce income inequality in Burundi."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.2a.i",
+        "question": "Using a diagram and the information above, explain why traffic congestion in India may be considered an example of market failure."
+    },
+    {
+        "identifier": "22M.3.HL.TZ0.2b",
+        "question": "Using the text/data provided and your knowledge of economics, recommend a policy which could be introduced by the government of India in order to address the problem of traffic congestion in New Delhi."
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.1a",
+        "question": "Explain why the existence of positive externalities of consumption would lead to allocative inefficiency and thus a welfare loss."
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.1b",
+        "question": "Using real-world examples, evaluate the policies a government might adopt to respond to a market situation in which significant asymmetric information exists."
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.2a",
+        "question": "Explain why a sustainable level of government (national) debt is an important macroeconomic objective."
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.2b",
+        "question": "Using real-world examples, discuss the potential trade-off between unemployment and inflation."
+    },
+    {
+        "identifier": "22N.1.HL.TZ0.3b",
+        "question": "Using real-world examples, evaluate the decision of a country to remain a member of a trading bloc."
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.1a",
+        "question": "Explain two forms of government intervention in markets."
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.1b",
+        "question": "Using real-world examples, discuss the view that governments should intervene if markets fail to provide public goods."
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.2a",
+        "question": "Explain two goals of fiscal policy."
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.2b",
+        "question": "Using real-world examples, evaluate the use of fiscal policy to close a deflationary/recessionary gap."
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.3a",
+        "question": "Explain two factors that might cause an appreciation of a currency."
+    },
+    {
+        "identifier": "22N.1.SL.TZ0.3b",
+        "question": "Using real-world examples, discuss the consequences for an economy of an appreciation of its currency."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.i",
+        "question": "Determine the missing cost figures and insert your answers in Table 1."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.ii",
+        "question": "Assuming that this catering market is in long-run equilibrium, sketch a diagram in which the profit-maximizing level of output for a firm in this market is shown."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.iii",
+        "question": "Using Figure 1, calculate the change in the consumer surplus resulting from this government intervention."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.iv",
+        "question": "With reference to Figure 1, explain how the price floor will impact on allocative efficiency in the market for tomatoes."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.v",
+        "question": "Calculate the indirect tax paid by airlines for the catering meals they bought in 2021 if the domestic indirect tax rate on food was 6.5\u200a% and their expenditure on meals was US$54\u2009506.70."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.vi",
+        "question": "The impact of a 4.5\u200a% rise in the price of airline tickets on the quantity of leisure travel demanded has been calculated to be -10.26\u200a%. Using the figures in Table 3, calculate the impact of the same 4.5\u200a% rise in the price of airline tickets on the quantity of business travel demanded."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1a.vii",
+        "question": "Using relevant information from Table 3, describe the expected impact this rise in global incomes will have on the demand for domestic routes in relation to the demand for international routes."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.1b",
+        "question": "Using the text/data provided and your knowledge of economics, recommend a policy that may be implemented to reduce the contribution of emissions the aviation industry makes to global warming."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.2a.v",
+        "question": "Using information from Table 4, calculate the additional income tax Beycan would pay if the Turkish government decided to increase the marginal tax rate for incomes over TL600\u2009001 to 55\u200a%, as it has been in Austria since 2016."
+    },
+    {
+        "identifier": "22N.3.HL.TZ0.2a.vi",
+        "question": "Using the income distribution information in Table 5, construct a fully labelled Lorenz curve diagram for Turkey in 2017."
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.1a",
+        "question": "Explain why, in monopolistic competition, abnormal profits can be made only in the short run."
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.1b",
+        "question": "Using real-world examples, discuss the view that monopolistic competition is a\u00a0more desirable market structure than oligopoly."
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.2a",
+        "question": "Explain the natural rate of unemployment."
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.2b",
+        "question": "Using real-world examples, evaluate the effectiveness of monetary policy in\u00a0reducing a large deflationary (recessionary) gap."
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.3a",
+        "question": "Explain how education programmes and health programmes can promote\u00a0economic development.\u00a0"
+    },
+    {
+        "identifier": "23M.1.HL.TZ1.3b",
+        "question": "Using real-world examples, discuss the view that the weak institutional framework\u00a0in many economically least developed countries (ELDCs) represents the most\u00a0significant barrier to economic growth."
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.1a",
+        "question": "Explain why products may have different income elasticities of demand."
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.1b",
+        "question": "Using real-world examples, discuss the assumption that consumers always seek\u00a0to maximize their utility.\u00a0"
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.2a",
+        "question": "Explain two economic costs of high unemployment."
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.2b",
+        "question": "Using real-world examples, discuss the view that low unemployment can only be\u00a0achieved at the expense of higher inflation."
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.3a",
+        "question": "Explain how dependence on primary sector production may be a barrier to\u00a0economic growth.\u00a0"
+    },
+    {
+        "identifier": "23M.1.HL.TZ2.3b",
+        "question": "Using real-world examples, evaluate the view that market-based policies may\u00a0be ineffective in promoting the economic development of the world\u2019s poorest\u00a0countries.\u00a0"
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.1a",
+        "question": "Explain why, in the case of healthcare and education, positive externalities might\u00a0cause market failure."
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.1b",
+        "question": "Using real-world examples, discuss whether the provision of subsidies is the best\u00a0way to increase the consumption of merit goods."
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.2a",
+        "question": "Explain two costs of deflation."
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.2b",
+        "question": "Using real-world examples, discuss the view that high inflation is a more\u00a0significant problem than high unemployment."
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.3a",
+        "question": "Explain how being trapped in a poverty cycle may be a barrier to economic growth\u00a0for a country."
+    },
+    {
+        "identifier": "23M.1.SL.TZ1.3b",
+        "question": "Using real-world examples, discuss the view that economic growth will always lead to economic development."
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.1a",
+        "question": "Explain two types of government intervention that could be used to correct the\u00a0market failure arising from the consumption of demerit goods."
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.1b",
+        "question": "Using real-world examples, discuss whether public goods should always be\u00a0provided directly by the government."
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.2a",
+        "question": "Explain the difficulties involved in measuring poverty."
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.2b",
+        "question": "Using real-world examples, evaluate the view that inequality can best be reduced\u00a0through the use of taxation."
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.3a",
+        "question": "Explain two reasons why a high level of government indebtedness can act as a\u00a0barrier to economic growth.\u00a0"
+    },
+    {
+        "identifier": "23M.1.SL.TZ2.3b",
+        "question": "Using real-world examples, evaluate the effectiveness of foreign aid in promoting\u00a0economic development.\u00a0"
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1ai",
+        "question": "Define the term gross domestic product (GDP) indicated in bold in the text (Text A, paragraph 2)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1aii",
+        "question": "Define the term sustainability indicated in bold in the text (Text B, paragraph 4)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1bi",
+        "question": "Using information from Table 1, calculate the change in Uruguay\u2019s current\u00a0account balance between 2018 and 2019."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1biii",
+        "question": "Using information from Table 2, sketch the change in Uruguay\u2019s Lorenz curve\u00a0from 2010 to 2015."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1c",
+        "question": "Using a demand and supply diagram, explain how China might have contributed to the Uruguayan soybean producers\u2019 higher (total) revenue (Text A, paragraph 2)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1d",
+        "question": "Using an exchange rate diagram, explain how the end of the commodity boom\u00a0might have contributed to the depreciation of the peso (Text A, paragraph 4)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1e",
+        "question": "Using an appropriate diagram, explain how the MERCOSUR-EU free trade agreement may lead to higher structural unemployment in Uruguay\u00a0(Text B, paragraph 3)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1f",
+        "question": "Using an AD/AS diagram, explain the likely impact of the reduction of the common\u00a0external tariff on Uruguay\u2019s potential (long-term) output (Text C, paragraph 1)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.1g",
+        "question": "Using information from the texts/data and your knowledge of economics, discuss the impact of economic integration on the Uruguayan economy."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2ai",
+        "question": "Define the term relative poverty indicated in bold in the text (Text D, paragraph 4)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2aii",
+        "question": "Define the term infrastructure indicated in bold in the text (Text E, paragraph 1)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2bi",
+        "question": "Using the information in Table 3, calculate the inflation rate in Cameroon\u00a0in 2019."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2c",
+        "question": "Using an AD/AS diagram, explain how expansionary fiscal policy has supported economic growth in Cameroon (Text D, paragraph 3)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2d",
+        "question": "Using an exchange rate diagram, explain how capital flight may increase the overvaluation of the franc (Text D, paragraph 6)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2e",
+        "question": "Using a demand and supply diagram, explain how government subsidies may help to keep food prices low (Text E, paragraph 4)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2f",
+        "question": "Using an international trade diagram, explain the effect of removing tariffs on the imports of fertilizer into Cameroon (Text F)."
+    },
+    {
+        "identifier": "23M.2.SL.TZ0.2g",
+        "question": "Using information from the texts/data and your knowledge of economics, discuss the need for a balance between market-oriented policies and government intervention to promote economic development in Cameroon."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1ai",
+        "question": "Using the information in Figure 1, calculate the price elasticity of demand for capsicums when the price increases from NZ$18 per kg to NZ$24 per kg."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1aii",
+        "question": "Calculate the loss in consumer surplus resulting from the increase in the price of capsicums from NZ$18 per kg to NZ$24 per kg."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1aiii",
+        "question": "Calculate the revenue per kilogram (after tax has been paid) to producers when the price is NZ$24 per kg."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1aiv",
+        "question": "With reference to Figure 1, explain why the price elasticity of demand for capsicums would change if the price continued to increase beyond NZ$24 per kg."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1avii",
+        "question": "Using the data provided in Figure 2, calculate the profit earned by these firms if they are operating at the profit-maximizing level of output in the market for cheese."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.1b",
+        "question": "Using the text/data provided and your knowledge of economics, recommend a\u00a0policy which could be introduced by the New Zealand Commerce Commission to\u00a0limit the possible abuse of market power in the supermarket industry in New Zealand.\u00a0"
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2ai",
+        "question": "Using the information provided in Table 1, calculate the inflation rate for\u00a0Nigeria between 2020 and 2021."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2aiv",
+        "question": "A Nigerian business pays US$14 000 every year to a consultant in the\u00a0United States. Using the information in Table 2, calculate the increase in\u00a0the cost of this payment, in naira, between 2018 and 2020.\u00a0"
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2av",
+        "question": "Define the term overvalued currency."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2avi",
+        "question": "Using an exchange rate diagram, explain how the Central Bank of Nigeria might attempt to maintain a fixed exchange rate."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2avii",
+        "question": "Calculate the cost of this shipment in US$ at the official exchange rate\u00a0(Table 2)."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2aviii",
+        "question": "Using an AD/AS diagram and information from Table 2, explain how the change in the official value of the naira between 2018 and 2020 might have influenced the rate of inflation for Nigeria."
+    },
+    {
+        "identifier": "23M.3.HL.TZ0.2b",
+        "question": "Using the text/data provided and your knowledge of economics, recommend a\u00a0policy which could be introduced in Nigeria to stabilize the value of the naira."
+    },
+    {
+        "identifier": "SPM.1.HL.TZ0.1b",
+        "question": "Using real-world examples, evaluate different approaches to managing common access resources."
+    },
+    {
+        "identifier": "SPM.1.HL.TZ0.2b",
+        "question": "Using real-world examples, evaluate the effectiveness of monetary policy to achieve low unemployment."
+    },
+    {
+        "identifier": "SPM.1.HL.TZ0.3b",
+        "question": "Using real-world examples, discuss the possible implications of a persistent current account deficit."
+    },
+    {
+        "identifier": "SPM.1.SL.TZ0.1a",
+        "question": "Explain two reasons why a government might set a price ceiling (maximum price) on a good."
+    },
+    {
+        "identifier": "SPM.1.SL.TZ0.1b",
+        "question": "Using real-world examples, discuss the consequences of a price ceiling on stakeholders."
+    },
+    {
+        "identifier": "SPM.1.SL.TZ0.2b",
+        "question": "Using real-world examples, evaluate the effectiveness of monetary policy to achieve low inflation."
+    },
+    {
+        "identifier": "SPM.1.SL.TZ0.3b",
+        "question": "Using real-world examples, discuss the consequences of a fall in a country\u2019s exchange rate."
+    }
+]
